@@ -2,7 +2,7 @@
 
 **Team:** Claire Johnson and Gianna Murrell
 
-**Final notebook:** `BUS3392_Combined_Simplified.ipynb`
+**Final notebook:** `BUS3392_Final.ipynb`
 
 Earlier versions, kept to show our progress:
 - `BUS3392_Combined.ipynb`: second combined version, with the data fixes
